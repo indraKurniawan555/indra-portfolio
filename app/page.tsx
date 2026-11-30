@@ -101,10 +101,6 @@ export default function Home() {
   const [activePhoto, setActivePhoto] = useState<number | null>(null);
   const [activeProject, setActiveProject] = useState<(typeof projects)[number] | null>(null);
   const [themeTransition, setThemeTransition] = useState(false);
-  const [webShot, setWebShot] = useState(false);
-  const webShotTimerRef = useRef<number | null>(null);
-  const webScrollTimerRef = useRef<number | null>(null);
-  const webTargetTimerRef = useRef<number | null>(null);
   const visibleProjects = useMemo(() => filter === "All" ? projects : projects.filter((project) => project.category === filter), [filter]);
   const galleryPhotos = useMemo(() => photoSlots, []);
 
@@ -160,18 +156,7 @@ export default function Home() {
     if (!section) return;
     event.preventDefault();
     setMenuOpen(false);
-    if (webScrollTimerRef.current !== null) window.clearTimeout(webScrollTimerRef.current);
-    if (webShotTimerRef.current !== null) window.clearTimeout(webShotTimerRef.current);
-    if (webTargetTimerRef.current !== null) window.clearTimeout(webTargetTimerRef.current);
-    section.classList.remove("web-pull-target");
-    void (section as HTMLElement).offsetWidth;
-    section.classList.add("web-pull-target");
-    setWebShot(true);
-    webScrollTimerRef.current = window.setTimeout(() => {
-      section.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
-    }, reduceMotion ? 0 : 140);
-    webTargetTimerRef.current = window.setTimeout(() => section.classList.remove("web-pull-target"), reduceMotion ? 80 : 820);
-    webShotTimerRef.current = window.setTimeout(() => setWebShot(false), reduceMotion ? 80 : 900);
+    section.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
   }
   function submitContact(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -182,7 +167,6 @@ export default function Home() {
 
   return (
     <main className="site-shell">
-      {webShot && <div className="web-shot" aria-hidden="true"><span className="web-shot-single" /></div>}
       <header className="site-header">
         <p className="sr-only">Indra Kurniawan — Web Developer and SEO Specialist in Indonesia</p>
         <a href="#home" className="brand" aria-label="Indra home"><span className="brand-mark">I</span><span>INDRA<span className="brand-dot">{"//"}</span>HERO</span></a>
