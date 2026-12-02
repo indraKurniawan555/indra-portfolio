@@ -15,7 +15,7 @@ function getTransporter() {
   const config = getEmailConfig()
   if (!config) return null
 
-  return nodemailer.createTransporter({
+  return nodemailer.createTransport({
     service: 'gmail',
     auth: {
       user: config.user,
