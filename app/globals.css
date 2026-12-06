@@ -820,6 +820,11 @@ h2 { font-size: clamp(46px, 6.2vw, 84px); text-shadow: 3px 3px 0 var(--yellow); 
   .hero-panel-right { margin-right: 0; margin-left: 0; }
   .hero-panel-right .hero-actions { flex-direction: column; }
   .hero-bottom-note { right: 20px; left: 20px; justify-content: center; transform: none; }
+  .hero-visual:before {
+    top: auto;
+    bottom: 315px;
+    margin-top: 20px;
+  }
 }
 
 /* Moments gallery: static superhero comic panels, original photos untouched. */

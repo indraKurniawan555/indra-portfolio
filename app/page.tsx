@@ -37,35 +37,35 @@ const projects: Project[] = [
     number: "01", title: "Outbound Gresik", description: "WordPress website for an outbound and tour provider. Applied keyword research, on-page SEO, content optimization, and technical SEO; achieved first position for the keyword “Outbound Gresik”.",
     tags: ["WordPress", "SEO", "Google Search Console"], category: "SEO" as ProjectCategory, accent: "orange", image: "/uploads/tampilan%20Website.jpeg", link: "https://beadoutbound.com/outbound-gresik/", github: "",
     tests: [
-      { label: "Search Console evidence", note: "Search visibility and ranking progress after SEO optimization.", image: "/uploads/SEO%20BEAD.jpeg" },
-      { label: "Search performance report", note: "Additional search performance snapshot for the project.", image: "/uploads/SEO%20BEAD%20crop.jpeg" },
+      { label: "Search Console evidence", note: "Search visibility and ranking progress after SEO optimization.", image: "/uploads/SEO BEAD.jpeg" },
+      { label: "Search performance report", note: "Additional search performance snapshot for the project.", image: "/uploads/SEO BEAD crop.jpeg" },
       { label: "Desktop performance", note: "PageSpeed result for the optimized website.", image: "/uploads/pagespeed1_outbound.jpeg" },
-      { label: "Mobile performance", note: "Mobile PageSpeed result for the optimized website.", image: "/uploads/pagespeed2_outbond.jpeg" },
+      { label: "Mobile performance", note: "Mobile PageSpeed result for the optimized website.", image: "/uploads/pagespeed2_outbound.jpeg" },
     ],
   },
   {
     number: "02", title: "Koperasi Merah Putih Desa Pongangan", description: "Digital cooperative information system with member data, UMKM marketplace, announcements, management structure, admin authentication, and management dashboard.",
     tags: ["Information System", "PHP", "MySQL"], category: "Web Development" as ProjectCategory, accent: "violet", image: "/uploads/Koperasi.jpeg", link: "https://www.kopdespongangan.web.id/", github: "",
     tests: [
-      { label: "SEO monitoring", note: "Search optimization evidence for the KOPDES information system.", image: "/uploads/SEO%20KOPDES.jpeg" },
-      { label: "Search report", note: "Focused search visibility snapshot for the project.", image: "/uploads/SEO%20KOPDES%20crop.jpeg" },
+      { label: "SEO monitoring", note: "Search optimization evidence for the KOPDES information system.", image: "/uploads/SEO KOPDES.jpeg" },
+      { label: "Search report", note: "Focused search visibility snapshot for the project.", image: "/uploads/SEO KOPDES crop.jpeg" },
     ],
   },
   {
     number: "03", title: "Blog Ayam Bakar Pak D", description: "A content website with a clear editorial structure and performance-focused experience, supported by SEO monitoring and optimization.",
     tags: ["WordPress", "SEO", "Performance"], category: "Web Development" as ProjectCategory, accent: "blue", image: "/uploads/Blog%20Ayam%20Bakar%20Pak%20D.jpeg", link: "https://blog.ayambakarpakde.com/", github: "",
     tests: [
-      { label: "Desktop performance", note: "PageSpeed result used to improve the website experience.", image: "/uploads/Pagespeed_blogpakd.jpeg" },
-      { label: "Mobile performance", note: "Mobile PageSpeed result for the content website.", image: "/uploads/pagespeed2_blogpakd.jpeg" },
+      { label: "Desktop performance", note: "PageSpeed result used to improve the website experience.", image: "/uploads/Pagespeed blogpakd.jpeg" },
+      { label: "Mobile performance", note: "Mobile PageSpeed result for the content website.", image: "/uploads/pagespeed2 blogpakd.jpeg" },
     ],
   },
   {
     number: "04", title: "Budaya Indonesia", description: "Android project exploring Indonesian culture through a native mobile experience and REST API integration.",
-    tags: ["Kotlin", "REST API", "Android"], category: "Mobile" as ProjectCategory, accent: "pink", image: "/uploads/Budaya%20Indonesia.jpeg", github: "", tests: [],
+    tags: ["Kotlin", "REST API", "Android"], category: "Mobile" as ProjectCategory, accent: "pink", image: "/uploads/Budaya Indonesia.jpeg", github: "", tests: [],
   },
   {
     number: "05", title: "Technotainment", description: "Information platform developed through UKM-FT ITC to share competitions and provide participant registration.",
-    tags: ["PHP", "Web Development", "Content"], category: "Web Development" as ProjectCategory, accent: "cyan", image: "/uploads/foto%20itc.jpeg", github: "", tests: [],
+    tags: ["PHP", "Web Development", "Content"], category: "Web Development" as ProjectCategory, accent: "cyan", image: "/uploads/foto itc.jpeg", github: "", tests: [],
   },
 ];
 const certificates = [
@@ -88,8 +88,8 @@ const timeline = [
 const fadeUp: Variants = { hidden: { opacity: 0, y: 24 }, visible: { opacity: 1, y: 0, transition: { duration: 0.65, ease: "easeOut" } } };
 const photoSlots = [
   { label: "Portrait / 01", caption: "Graduation moment", tone: "portrait", src: "/uploads/foto wisuda.jpeg" },
-  { label: "Field notes / 02", caption: "Practical work", tone: "field", src: "/uploads/foto%20KP.jpeg" },
-  { label: "Internship / 03", caption: "Internship moments captured", tone: "practice", src: "/uploads/foto%20magang.jpeg" },
+  { label: "Field notes / 02", caption: "Practical work", tone: "field", src: "/uploads/Foto KP.jpeg" },
+  { label: "Internship / 03", caption: "Internship moments captured", tone: "practice", src: "/uploads/foto magang.jpeg" },
 ];
 
 export default function Home() {
