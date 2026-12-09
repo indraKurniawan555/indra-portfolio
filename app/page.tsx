@@ -168,8 +168,8 @@ export default function Home() {
   return (
     <main className="site-shell">
       <header className="site-header">
-        <p className="sr-only">Indra Kurniawan — Web Developer and SEO Specialist in Indonesia</p>
-        <a href="#home" className="brand" aria-label="Indra home"><span className="brand-mark">I</span><span>Indra Kurniawan</span></a>
+        <p className="sr-only">INDRA PORTFOLIO — Web Developer and SEO Specialist in Indonesia</p>
+        <a href="#home" className="brand" aria-label="INDRA PORTFOLIO home"><span className="brand-mark">I</span><span>INDRA PORTFOLIO</span></a>
         <nav className={`main-nav ${menuOpen ? "is-open" : ""}`} aria-label="Main navigation">{navItems.map((item) => <a key={item} href={`#${item.toLowerCase()}`} onClick={navigateToSection}>{item}</a>)}</nav>
         <div className="header-actions"><button type="button" className={`theme-toggle ${themeTransition ? "is-switching" : ""}`} onClick={toggleTheme} aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} mode`}>{theme === "dark" ? <Sun size={16} /> : <Moon size={16} />}</button><a className="header-cta" href="#contact" onClick={navigateToSection}>Let&apos;s talk <ArrowUpRight size={15} /></a><button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation menu">{menuOpen ? <X size={21} /> : <Menu size={21} />}</button></div>
       </header>
